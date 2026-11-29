@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.toopen-topwindow" path="/org/gnome/shell/extensions/toopen-topwindow/">
+    <key name="panel-box" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'left'</default>
+      <summary>Default top bar box</summary>
+      <description>Default box used when adding the indicator: left, center, or right. If Top Bar Organizer manages this item, its order takes precedence.</description>
+    </key>
+
+    <key name="panel-position" type="i">
+      <range min="0" max="50"/>
+      <default>1</default>
+      <summary>Default top bar position</summary>
+      <description>Default index in the selected top bar box. Used as initial placement; Top Bar Organizer may reorder it.</description>
+    </key>
+  </schema>
+</schemalist>

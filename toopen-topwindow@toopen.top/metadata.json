@@ -1,0 +1,8 @@
+{
+  "uuid": "toopen-topwindow@toopen.top",
+  "name": "ToOpen Top Window",
+  "description": "Top bar button: left click minimizes/restores all windows in current workspace, right click toggles always-on-top for the focused window.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.toopen-topwindow",
+  "url": "https://github.com/toopen-top/toopen-topwindow"
+}
