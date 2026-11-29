@@ -56,8 +56,10 @@
 - 实现左键逻辑：当前工作区普通窗口最小化；再次点击仅恢复本次由扩展最小化的窗口。
 - 实现右键逻辑：对当前焦点普通窗口执行 `make_above()/unmake_above()`。
 - 实现置顶状态图标：默认窗口图标 `icons/window-symbolic.svg`，置顶时窗口+图钉 `icons/window-pinned-symbolic.svg`；监听焦点与窗口 `above` 状态变化。
-- 编写文档：`README.md`、`README_zh.md`（含功能、技术栈、安装/使用/调试说明）。
+- 编写文档：仓库根目录 `README.md`、`README_zh.md`（含功能、技术栈、安装/使用/调试说明）。
+- 项目记录 `AGENTS.md` 放在仓库根目录；扩展目录仅保留扩展运行所需文件。
 - 已将更新复制安装到 `~/.local/share/gnome-shell/extensions/toopen-topwindow@toopen.top/`。
+- 已初始化 Git 仓库并推送到 `https://github.com/toopen-top/toopen-topwindow.git`（`main`）。
 
 ### 进行中
 
